@@ -35,7 +35,7 @@
     "@fontsource/plus-jakarta-sans": "^5.2.8",
     "ant-design-vue": "^4.2.6",
     "axios": "^1.7.9",
-    "dayjs": "^1.11.13",
+    "dayjs": "^1.11.23",
     "leaflet": "^1.9.4",
     "pinia": "^2.3.0",
     "vite-plugin-pwa": "^0.21.1",
