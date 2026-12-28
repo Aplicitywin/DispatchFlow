@@ -99,7 +99,7 @@
                 <groupId>org.jacoco</groupId>
                 <artifactId>jacoco-maven-plugin</artifactId>
                 <!-- 0.8.14 起官方支持 Java 25（class file major 69），测试 JDK 与项目 Java 21 统一由 release 编译约束 -->
-                <version>0.8.14</version>
+                <version>0.8.16</version>
                 <executions>
                     <execution>
                         <goals>
